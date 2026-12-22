@@ -87,8 +87,8 @@ function e($value): string
     <?php if ($results !== null): ?>
         <div class="card border-info mb-4">
             <div class="card-body text-primary font-weight-bold">
-                <p class="mb-2">POWER : <?= e(round($results['power_kW'], 5)) ?>kW</p>
-                <p class="mb-0">RATE : <?= e(round($results['rate_rm'], 3)) ?>RM</p>
+                <p class="mb-2">POWER : <?= e(round($results['power_kw'], 5)) ?> kW</p>
+                <p class="mb-0">RATE : <?= e(round($results['rate_rm'], 3)) ?> RM</p>
             </div>
         </div>
 
